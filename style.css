@@ -470,8 +470,8 @@ body {
 @media (max-width:1200px) {
     .footer-nav-wrapper {
         width: 100%;
-        margin-left: 7.5rem;
-        gap: 20rem;
+        margin-left: 7rem;
+        gap: 15rem;
     }
     
 }
@@ -479,7 +479,7 @@ body {
     .footer-nav-wrapper {
         width: 100%;
         margin-left: 2rem;
-        gap: 10rem;
+        gap: 7rem;
     }
     
 }
