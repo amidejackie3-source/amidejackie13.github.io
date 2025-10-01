@@ -460,13 +460,15 @@ body {
     .footer-nav-wrapper {
         width: 100%;
         margin-left: 7.5rem;
+        gap: 20rem;
     }
     
 }
 @media (max-width:600px) {
     .footer-nav-wrapper {
         width: 100%;
-        margin-left: 5rem;
+        margin-left: 2rem;
+        gap: 10rem;
     }
     
 }
